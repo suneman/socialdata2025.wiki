@@ -12,8 +12,6 @@ Practical Info:
 
 ## Lectures
 
-* **[Before week 1: Info.]()** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
-
 * **[Before week 1: Python BootCamp.]()** Python is the key tool we use in this class. If you don't feel 100% ready this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
 
     * Reading I: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html). Just work through the examples in your own Jupyter Notebook.
