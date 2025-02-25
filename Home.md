@@ -10,6 +10,14 @@ Practical Info:
  * **Equipment**: You will need *a laptop work on* and *headphones*.
  * **Communication**: Is via Teams, you can find a link to the Teams space on DTU Learn.
 
+## Assignments
+
+You should use DTU Learn to submit your assignments. 
+
+* Get **[Assignment 1 here](https://github.com/suneman/socialdata2025/blob/main/assignments/Assignment1.ipynb)**. 
+
+For details on deadlines, etc, check out the [course overview](https://github.com/suneman/socialdata2025/wiki/Course-Overview).
+
 ## Lectures
 
 * **[Before week 1: Python BootCamp.](https://nbviewer.org/github/suneman/socialdata2025/blob/main/lectures/PythonBootcamp.ipynb)** Python is the key tool we use in this class. If you don't feel 100% comfortable with Python, this notebook offers a quick refresher course. You will learn about installing python, about `jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
