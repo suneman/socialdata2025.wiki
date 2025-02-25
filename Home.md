@@ -28,3 +28,7 @@ Practical Info:
 * **[Week 3: Plotting single variable data.](https://nbviewer.org/github/suneman/socialdata2025/blob/main/lectures/Week3.ipynb)** This week we go deeper with the dataviz lectures. We'll also start reading independently and learn about the many different ways you can visualize just a single variable. Finally, we'll have some fun plotting data on a map.
 
     * Reading: Data Analysis with Open Source Tools Chapter 2. To find the text, go to the Teams space and look in `Files/Week3`.
+
+* **[Week 4: Heatmaps](https://nbviewer.org/github/suneman/socialdata2025/blob/main/lectures/Week4.ipynb)**. GeoSpatial data is a very important category, so this week we dig deeper with options for visualizing that data-type. Including strategies for making little movies. We also have an exercise which draws on some of the work we've done in previous weeks, putting it all together. I hope you enjoy todays relatively light load. 
+
+    * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
