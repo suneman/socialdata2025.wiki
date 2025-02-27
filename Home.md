@@ -40,3 +40,8 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 * **[Week 4: Heatmaps](https://nbviewer.org/github/suneman/socialdata2025/blob/main/lectures/Week4.ipynb)**. GeoSpatial data is a very important category, so this week we dig deeper with options for visualizing that data-type. Including strategies for making little movies. We also have an exercise which draws on some of the work we've done in previous weeks, putting it all together. I hope you enjoy todays relatively light load. 
 
     * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
+
+
+* **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2025/blob/main/lectures/Week5.ipynb)**. This lecture features an exploration of data with two variables, something which we have read about (see below). Then we do logarithmic plots and have lots of fun with linear regression, and its associated math.
+
+    * Reading: DAOST Chapter 3. It's on Teams in the `Files` tab.
