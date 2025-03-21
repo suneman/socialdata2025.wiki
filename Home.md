@@ -49,8 +49,12 @@ For details on deadlines, etc, check out the [course overview](https://github.co
 
 * **[Week 6: Interactive plotting](https://nbviewer.org/github/suneman/socialdata2025/blob/main/lectures/Week6.ipynb)**. The main point of this lecture is to get started with interactive plotting. We also do another lecture on visualization with the same theme + read a little bit on *narrative* data visualization.
 
-   * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. This paper is by Edward Segel and Jeffrey
+   * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), section 1-3. 
 
 * **[Week 7: Setting up a website for dataviz](https://github.com/suneman/socialdata2025/blob/main/lectures/Week7.ipynb)**. For the final project you'll need a website to display your visualizations. You're going to create the website as part of the course.
 
   * Reading: There's actually a fair amount of documentation to wrap your brains around, but it's spread out across [the instructions inside the lecture itself](https://github.com/suneman/socialdata2025/blob/main/lectures/Week7.ipynb). So my recommendation is simply to get started on the website creation.
+
+* **[Week 8: Getting ready for project mode](https://github.com/suneman/socialdata2025/blob/main/lectures/Week8.ipynb)**. Today we're going to read a bit more about narrative data viz & then get ready for independent work by creating a micro-project base on the work in the course up to now.
+
+   * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf), the rest of it. 
