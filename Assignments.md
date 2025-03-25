@@ -12,7 +12,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * It is possible to have fewer than 3 group members, but **we judge all reports the same**, so being 3 in a group decreases the amount of writing you have to do.
 * **Remember to write a final section at the end of the report specifying the contributions of the various group members.** I recommend calling that section "Contributions".
 
-## Formalia regarding Assignments
+## Formalia regarding Assignment 1
 *We will be grading your .ipynb file, it should be uploaded via [probably DTU Learn]*
 
 * For the delivery:
@@ -33,3 +33,8 @@ Some useful tips:
 * The notebook is designed to contain your code, so do include it. But do keep it short & neat. Make sure that your notebook does not contain irrelevant output, e.g. unnecessary print, etc.
 * Format your plots properly. **Axes must be labeled**, make sure there's text explaining the figure, etc.
 * Be precise, write as objectively as possible - if you make an observation, support it with data and theory.
+
+## Formalia regarding Assignment 2
+
+* You're handing in a website, so simply hand in a text file with a link to the website on DTU Learn.
+* There's detailed list of requirements for the website on the [Week 8](https://github.com/suneman/socialdata2025/blob/main/lectures/Week8.ipynb) notebook, make sure you read each and every bullet point for max points.
