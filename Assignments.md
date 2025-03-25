@@ -38,3 +38,4 @@ Some useful tips:
 
 * You're handing in a website, so simply hand in a text file with a link to the website on DTU Learn.
 * There's detailed list of requirements for the website on the [Week 8](https://github.com/suneman/socialdata2025/blob/main/lectures/Week8.ipynb) notebook, make sure you read each and every bullet point for max points.
+* Remember that because the website is on GitHub we can check the timestamps of when files were changed/uploaded - so don't update the site after the deadline.
