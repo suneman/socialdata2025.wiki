@@ -102,6 +102,5 @@ The notebook should contain your analysis and code. Please structure it into the
   - It is **not** OK simply to write "All group members contributed equally".
 8. Make sure that you use references when they're needed and follow academic standards.
 
-You host the notebook somewhere (e.g. on your GitHub site) and link to it from your website.
 
-> **Handing in the assignment**: Simply upload the link to your main website via DTU Learn. 
+> **Handing in the assignment**: Simply upload the link to your main website via DTU Learn. (You host the notebook somewhere - e.g. on your GitHub site - and link to it from your website.)
