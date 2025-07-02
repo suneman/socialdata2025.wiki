@@ -67,7 +67,7 @@ Your analysis behind the scenes can be technical and as advanced as you like (in
 The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) using the dynamic possibilities that a website affords. It is a way for you to present your work in a way that everyone can understand it (like something you could show your parents).
 
 
-**An explainer Jupyter Notebook**. The explainer notebook should contain all the behind the scenes data-analysis stuff, details on the dataset, why you've selected these particular visualizations, explanations  methodology, etc. 
+**An explainer Jupyter Notebook**. The explainer notebook should contain all the behind the scenes data-analysis stuff, details on the dataset, why you've selected these particular visualizations, explanations  methodology, etc. You link to the notebook from your main site.
 
 ##### More about the website
 
@@ -102,4 +102,6 @@ The notebook should contain your analysis and code. Please structure it into the
   - It is **not** OK simply to write "All group members contributed equally".
 8. Make sure that you use references when they're needed and follow academic standards.
 
-> **Handing in the assignment**: Simply upload the link to your website via DTU Learn. 
+You host the notebook somewhere (e.g. on your GitHub site) and link to it from your website.
+
+> **Handing in the assignment**: Simply upload the link to your main website via DTU Learn. 
